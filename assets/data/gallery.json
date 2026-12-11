@@ -13,6 +13,19 @@
     "notes": null
   },
   {
+    "id": "gallery_053",
+    "date": "2026-10-31",
+    "date_display": "2026.10.31",
+    "title_en": "The Ghost Running Experiments",
+    "title_zh": "我是做实验的鬼怪",
+    "image": "assets/albums-optimized/20261031_Lab-Ghost.webp",
+    "category": null,
+    "description_en": null,
+    "description_zh": null,
+    "source_filename": "20261031_Lab-Ghost.jpg",
+    "notes": null
+  },
+  {
     "id": "gallery_050",
     "date": "2026-10-30",
     "date_display": "2026.10.30",
@@ -192,6 +205,19 @@
     "description_en": null,
     "description_zh": null,
     "source_filename": "20260515_济州松岳山日出.jpg",
+    "notes": null
+  },
+  {
+    "id": "gallery_052",
+    "date": "2026-05-05",
+    "date_display": "2026.05.05",
+    "title_en": "Road Trip to Jindo",
+    "title_zh": "珍岛自驾游",
+    "image": "assets/albums-optimized/20260505_Jindo-Road-Trip.webp",
+    "category": null,
+    "description_en": null,
+    "description_zh": null,
+    "source_filename": "20260505_Jindo-Road-Trip.jpg",
     "notes": null
   },
   {
