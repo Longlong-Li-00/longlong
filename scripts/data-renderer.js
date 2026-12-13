@@ -190,7 +190,7 @@
     const profileLinks = document.querySelector("[data-home-profile-links]");
     if (profileLinks) {
       const nodes = [makeEmailLink("Email", "Email")];
-      ["google_scholar", "orcid", "linkedin", "homepage", "mntl"].forEach((id) => {
+      ["google_scholar", "orcid", "linkedin", "instagram", "homepage", "mntl"].forEach((id) => {
         const item = getProfileLink(links, id);
         if (!item || !item.url) return;
         const anchor = makeLinkChip(item.label_en || item.label_zh || "", item.url);
